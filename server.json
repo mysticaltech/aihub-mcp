@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aihub/aihub",
+  "title": "AiHub Intelligence",
+  "description": "Source-audited AI intelligence: model comparisons, breakthroughs, source scorecards & timelines.",
+  "version": "3.0.0",
+  "websiteUrl": "https://aihub.com/developers",
+  "icons": [
+    {
+      "src": "https://aihub.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://aihub.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/mysticaltech/aihub-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aihub.com/mcp"
+    }
+  ]
+}
