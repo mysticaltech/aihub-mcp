@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aihub/aihub",
   "title": "AiHub Intelligence",
-  "description": "Source-audited AI intelligence: model comparisons, breakthroughs, calibrated source scorecards & 195+ entity timelines.",
+  "description": "Source-audited AI intelligence: model comparisons, calibrated scorecards & 195+ entity timelines.",
   "version": "3.1.0",
   "websiteUrl": "https://aihub.com/developers",
   "icons": [
