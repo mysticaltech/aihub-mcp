@@ -1,0 +1,14 @@
+# Smithery.ai remote MCP server configuration
+startCommand:
+  type: "http"
+  url: "https://aihub.com/mcp"
+configSchema:
+  type: "object"
+  properties:
+    apiKey:
+      type: "string"
+      title: "AiHub API Key (Optional if using OAuth 2.1)"
+      description: "Personal aihub_live_... API key from https://aihub.com/account. Leave blank for OAuth 2.1 browser sign-in."
+  required: []
+exampleConfig:
+  apiKey: ""
